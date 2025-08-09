@@ -1,0 +1,6 @@
+#!/usr/bin/env sh
+set -eu
+echo "Compiling modules as a lint step..."
+find module -name '*.scm' -print0 | xargs -0 -n1 -I{} guild compile -L module {}
+
+

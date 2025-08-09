@@ -1,0 +1,9 @@
+**/*.go
+/build/
+/.deps/
+/.cache/
+*.log
+*~
+.DS_Store
+/.env
+

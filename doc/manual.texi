@@ -1,0 +1,7 @@
+\input texinfo
+@settitle guile-anthropic Manual
+
+@chapter Introduction
+guile-anthropic is a Guile Scheme client for the Anthropic API.
+
+
